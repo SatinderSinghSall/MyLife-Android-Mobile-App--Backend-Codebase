@@ -8,6 +8,57 @@ modules, document storage, notifications, and dashboard/analytics APIs.
 > Node.js, Express, and MongoDB. The Android client is developed
 > separately in `mylife-android`.
 
+---
+
+# 👨‍💻 About Me
+
+Hi, I'm **Satinder Singh Sall**, a Full-Stack Developer, AI Enthusiast, and MCA student passionate about building scalable digital products, intelligent software systems, and meaningful user experiences.
+
+My journey spans across **Web Development, Mobile Applications, Artificial Intelligence, Cloud Technologies, and Creative Writing**. I enjoy transforming ideas into production-ready solutions using modern technologies while continuously exploring emerging fields like Machine Learning, Computer Vision, and Automation.
+
+Currently, I'm pursuing my **Master of Computer Applications (MCA)** while actively developing full-stack applications, AI-powered solutions, and open-source learning resources. My work focuses on creating software that is not only functional but also scalable, maintainable, and impactful.
+
+## 🚀 What I'm Building
+
+- 🤖 AI-Powered Attendance System using Face Recognition & Voice Biometrics
+- 🌐 Modern Full-Stack Web Applications
+- 📱 Cross-Platform Mobile Applications
+- 🎮 Exploring Game Development & Interactive Experiences
+- 📚 Open-Source Learning Roadmaps and Technical Resources
+- ✍️ Satinder Poetry — A platform for original poetry, essays, and creative writing
+
+## 🛠️ Core Technologies
+
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS
+**Backend:** Node.js, Express.js, REST APIs
+**Databases:** MongoDB, PostgreSQL, MySQL, Firebase, Supabase
+**DevOps & Cloud:** Docker, GitHub Actions, Vercel, Render
+**Programming:** Python, Java, JavaScript, C++, C#, Kotlin
+**AI / ML:** Python, Computer Vision, Face Recognition, Automation
+**Mobile Apps:** High-Performance Android, iOS, Cross-Platform & Native Development
+
+## 🌍 Connect With Me
+
+🌐 Portfolio: https://satinder-portfolio.vercel.app
+
+💻 GitHub: https://github.com/SatinderSinghSall
+
+💼 LinkedIn: https://www.linkedin.com/in/satinder-singh-sall-b62049204/
+
+🎥 YouTube: https://www.youtube.com/@satindersinghsall.3841
+
+✍️ Satinder Poetry: https://satinderpoetry.com
+
+🤖 AI Attendance Project: https://ai-attendance-app-satinder.vercel.app/
+
+---
+
+> _"I believe great software is built at the intersection of engineering excellence, continuous learning, creativity, and real-world problem solving."_
+
+⭐ Always learning. Always building. Always improving.
+
+---
+
 ## Table of Contents
 
 - [Overview](#overview)
