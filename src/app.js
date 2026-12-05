@@ -28,6 +28,24 @@ import userRoutes from "./modules/users/user.routes.js";
 
 const app = express();
 
+// Root route
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Welcome to MyLife API",
+    application: "MyLife",
+    version: "1.0.0",
+    status: "running",
+    environment: env.NODE_ENV,
+    documentation: "/api-docs",
+    health: {
+      live: `${env.API_PREFIX}/health/live`,
+      ready: `${env.API_PREFIX}/health/ready`,
+    },
+    timestamp: new Date().toISOString(),
+  });
+});
+
 // Security headers
 app.use(helmet());
 
